@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: cashback-rewards
+  jpa:
+    open-in-view: false
+
+# Cashback rates, in percent of the purchase amount
+cashback:
+  default-rate: 1.0   # used for any category not listed below
+  rates:
+    groceries: 3.0
+    dining: 4.0
+    travel: 5.0
+    fuel: 2.0
